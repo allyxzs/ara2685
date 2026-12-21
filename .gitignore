@@ -1,0 +1,22 @@
+# ARA 2685 · Mountaineer — local-first static agent
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+.cache/
+*.tmp
+
+
+
+
+
+
+
+
+
+
+
